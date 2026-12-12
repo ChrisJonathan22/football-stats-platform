@@ -8,13 +8,18 @@ import FormControl from "@mui/material/FormControl";
 import type { SelectChangeEvent } from "@mui/material/Select";
 import Select from "@mui/material/Select";
 
-function LeaguesDropdown() {
+interface LeaguesDropdownProps {
+  setLeague: (leagueId: string) => void;
+}
+
+function LeaguesDropdown({ setLeague }: LeaguesDropdownProps) {
   const id = React.useId();
   const noLabelId = React.useId();
-  const [league, setLeague] = useState("");
+  const [league, setSelectedLeague] = useState("");
 
   const handleChange = (event: SelectChangeEvent) => {
     setLeague(event.target.value);
+    setSelectedLeague(event.target.value);
   };
 
   const {
