@@ -45,28 +45,6 @@ function LeaguesDropdown({ setLeague }: LeaguesDropdownProps) {
     <>
       <div>
         <h1>Leagues Dropdown</h1>
-        {/* <FormControl sx={{ m: 1, minWidth: 120 }}>
-          <InputLabel id={`${id}-label`}>Age</InputLabel>
-          <Select
-            aria-describedby={`${id}-helper-text`}
-            labelId={`${id}-label`}
-            id={id}
-            value={age}
-            label="Age"
-            onChange={handleChange}
-          >
-            <MenuItem value="">
-              <em>None</em>
-            </MenuItem>
-            <MenuItem value={10}>Ten</MenuItem>
-            <MenuItem value={20}>Twenty</MenuItem>
-            <MenuItem value={30}>Thirty</MenuItem>
-          </Select>
-          <FormHelperText id={`${id}-helper-text`}>
-            Visible label and helper text
-          </FormHelperText>
-        </FormControl> */}
-
         <FormControl sx={{ m: 1, minWidth: 120 }}>
           <InputLabel id={`${id}-label`}>League</InputLabel>
           <Select

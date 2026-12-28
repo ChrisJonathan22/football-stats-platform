@@ -74,8 +74,6 @@ function LeagueStanding({ leagueId }: LeagueStandingProps) {
     enabled: true,
   });
 
-  console.log("Leagues data...", leagueStandingResponse);
-
   interface Team {
     idTeam: string;
     strTeam: string;
